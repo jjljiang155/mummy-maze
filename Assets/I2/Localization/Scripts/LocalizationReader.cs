@@ -88,7 +88,7 @@ namespace I2.Loc
 			#else
 				/*using (System.IO.StreamReader reader = System.IO.File.OpenText(Path))
 				{
-					Text = reader.ReadToEnd();
+					FPS_Text = reader.ReadToEnd();
 				}*/
 				using (var reader = new StreamReader(Path, encoding ))
 					Text = reader.ReadToEnd();

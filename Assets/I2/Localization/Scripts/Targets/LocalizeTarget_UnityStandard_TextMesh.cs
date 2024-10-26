@@ -42,7 +42,7 @@ namespace I2.Loc
                 rend.material = newFont.material;
             }
 
-            //--[ Localize Text ]----------
+            //--[ Localize FPS_Text ]----------
             if (mInitializeAlignment)
             {
                 mInitializeAlignment = false;

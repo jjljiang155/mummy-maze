@@ -12,7 +12,7 @@ namespace I2.Loc
     public struct TranslationQuery
     {
         public string OrigText;
-        public string Text;           // Text without Tags
+        public string Text;           // FPS_Text without Tags
         public string LanguageCode;
         public string[] TargetLanguagesCode;
         public string[] Results;			// This is filled google returns the translations

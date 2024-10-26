@@ -471,8 +471,8 @@ namespace DG.Tweening
 
         #region Text
 
-        /// <summary>Tweens a Text's color to the given value.
-        /// Also stores the Text as the tween's target so it can be used for filtered operations</summary>
+        /// <summary>Tweens a FPS_Text's color to the given value.
+        /// Also stores the FPS_Text as the tween's target so it can be used for filtered operations</summary>
         /// <param name="endValue">The end value to reach</param><param name="duration">The duration of the tween</param>
         public static TweenerCore<Color, Color, ColorOptions> DOColor(this Text target, Color endValue, float duration)
         {
@@ -481,8 +481,8 @@ namespace DG.Tweening
             return t;
         }
 
-        /// <summary>Tweens a Text's alpha color to the given value.
-        /// Also stores the Text as the tween's target so it can be used for filtered operations</summary>
+        /// <summary>Tweens a FPS_Text's alpha color to the given value.
+        /// Also stores the FPS_Text as the tween's target so it can be used for filtered operations</summary>
         /// <param name="endValue">The end value to reach</param><param name="duration">The duration of the tween</param>
         public static TweenerCore<Color, Color, ColorOptions> DOFade(this Text target, float endValue, float duration)
         {
@@ -491,8 +491,8 @@ namespace DG.Tweening
             return t;
         }
 
-        /// <summary>Tweens a Text's text to the given value.
-        /// Also stores the Text as the tween's target so it can be used for filtered operations</summary>
+        /// <summary>Tweens a FPS_Text's text to the given value.
+        /// Also stores the FPS_Text as the tween's target so it can be used for filtered operations</summary>
         /// <param name="endValue">The end string to tween to</param><param name="duration">The duration of the tween</param>
         /// <param name="richTextEnabled">If TRUE (default), rich text will be interpreted correctly while animated,
         /// otherwise all tags will be considered as normal text</param>
@@ -560,10 +560,10 @@ namespace DG.Tweening
 
         #region Text
 
-        /// <summary>Tweens a Text's color BY the given value,
+        /// <summary>Tweens a FPS_Text's color BY the given value,
         /// in a way that allows other DOBlendableColor tweens to work together on the same target,
         /// instead than fight each other as multiple DOColor would do.
-        /// Also stores the Text as the tween's target so it can be used for filtered operations</summary>
+        /// Also stores the FPS_Text as the tween's target so it can be used for filtered operations</summary>
         /// <param name="endValue">The value to tween to</param><param name="duration">The duration of the tween</param>
         public static Tweener DOBlendableColor(this Text target, Color endValue, float duration)
         {
